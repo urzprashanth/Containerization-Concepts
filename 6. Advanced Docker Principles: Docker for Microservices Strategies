@@ -1,0 +1,56 @@
+MICROSERVICES IN DOCKER:
+
+• Microservices break applications into independent, loosely coupled services for flexibility and maintainability.
+• Containers isolate applications, are lighter than virtual machines, and enable easy deployment across environments.
+• Microservices support Agile development by allowing independent development, testing, and scaling of services.
+• Modular microservice architecture simplifies updates, improves resource use, and enables distributed team collaboration.
+• Legacy monolithic apps are increasingly modernized into container-based microservices for better scalability and agility.
+
+ELEMENTS OF A MICROSERVICE ARCHITECTURE:
+
+• Microservice architecture splits application into loosely coupled services.
+• Docker containers package microservices with dependencies for easy tracking and management.
+• Proper service inventory and clean APIs are crucial to avoid overhead and complexity.
+• Docker enables resource-efficient scaling and isolation of services using different languages.
+• Separate containers for data and databases ensure persistence and easier access.
+• Third-party tools like Prometheus aid monitoring, analytics, and continuous delivery automation.
+
+DOCKER CONTAINERS AND MICROSERVICES:
+
+• Docker enables packaging microservices with all dependencies into lightweight containers.
+• Containers provide task isolation, portability, easy deployment, scaling, and monitoring.
+• Docker standardizes development environments, simplifying CI/CD and collaboration.
+• Containers run isolated but can communicate, supporting diverse languages and frameworks.
+• Docker containers are portable across local, on-premise, and cloud platforms like AWS and GCP.
+
+MICROSERVICE ARCHITECTURE EFFICIENCY:
+
+• Microservice development requires team autonomy and clear workload separation.
+• Agile workflows suit microservices due to short iterations and frequent testing.
+• Well-defined, documented APIs are essential for microservice communication.
+• Each microservice should have a single, focused purpose to maintain separation of concerns.
+• Automated testing and CI/CD pipelines are critical for efficient, consistent microservice deployment.
+
+MICROSERVICE SECURITY CHALLENGE:
+
+• Microservices architecture breaks applications into loosely coupled services, improving scalability but increasing security complexity.
+• Security in microservices is decentralized, requiring individual authentication, authorization, and network security per service.
+• The attack surface is larger and more dynamic, demanding automated monitoring and layered security controls.
+• Use industry standards like OAUTH2 for authorization and implement security from development through deployment pipelines.
+• API gateways centralize authentication and firewall protection, simplifying security management across microservices.
+
+BENCHMARKING MICROSERVIES:
+
+• Benchmarking tests software performance to guide optimizations and improve efficiency.
+• It should be structured, documented, reproducible, and automated for consistent results.
+• Run benchmarks multiple times to calculate standard deviation and ensure accuracy.
+• Two approaches: saturate components to failure or gradually increase load for real-world insights.
+• Analyze and share findings with clear visuals and tailored presentations for technical and non-technical audiences.
+
+COMMON DOCKER AND MICROSERVICES SCENARIOS:
+
+• Docker enables isolated, containerized environments for microservices.
+• Microservices improve development speed, scalability, and deployment efficiency.
+• Each microservice runs in its own Docker container and communicates via APIs.
+• Legacy apps can be migrated to microservices incrementally, requiring new APIs and distributed data management.
+• Container orchestration tools like Kubernetes manage scaling and reliability of microservice deployments.
