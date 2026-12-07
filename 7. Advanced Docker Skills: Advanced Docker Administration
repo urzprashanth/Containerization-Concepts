@@ -1,0 +1,66 @@
+DOCKER CONTINUOUS INTEGRATION:
+
+• Continuous integration automates building, testing, and producing deployable artifacts from code changes.
+• Continuous delivery prepares and tracks releases with manual approvals before production deployment.
+• Continuous deployment automates production deployment after tests pass, requiring monitoring of environments.
+• Docker integrates with CI/CD by automating image builds, storing images in Docker Hub, and deploying via Docker Compose.
+• Docker Compose manages multi-container applications using YAML files and CLI commands for service orchestration.
+
+DOCKER LIFECYCLE MANAGEMENT:
+
+• Continuous integration automates building and testing code on every commit.
+• Docker lifecycle for CI includes creating unit tests, building images, testing, and pushing to a registry.
+• Use Docker containers for building to avoid host dependencies.
+• Store images in registries like Docker Hub for version control and distribution.
+• Best practices include automated builds, cloning production to test environments, and sharing CI results with the team.
+
+DOCKER SECURITY:
+
+• Docker security risks include threats to all containers and the host if one container is compromised.
+• Key security factors: Docker kernel isolation, Docker daemon privileges, and signed container enforcement.
+• Docker daemon runs with root privileges but can use rootless mode for safer operation.
+• Use Unix sockets and TLS to secure Docker daemon communication.
+• Configure Docker Engine to run only signed images and enable TLS with proper certificates for secure client-daemon communication.
+
+DOCKER CONTAINER MANAGEMENT:
+
+• Docker Hub enables teams to build, manage, and share Docker images via public or private repositories.
+• Access control is managed through organizations, teams, and collaborators with varying permissions.
+• Official and verified publisher images ensure trusted, secure content for common use cases.
+• Automated builds from GitHub/GitLab and webhooks support CI/CD integration and workflow automation.
+
+DOCKER ARCHITECTURE:
+
+• Docker architecture includes client, registry, and Docker host with daemon, containers, and images.
+• Docker client runs commands like build, pull, and run against the daemon and can be on different OS or hosts.
+• Docker daemon runs as a service, exposes REST APIs, and manages containers, images, volumes, and secrets.
+• Docker registry stores and distributes images, supporting public/private repos and official trusted images.
+• Images are templates for containers; containers are isolated runnable instances configured for networking and resources.
+
+DOCKER CONTENT TRUST:
+
+• Docker Content Trust uses digital signatures to ensure image authenticity.
+• Trust keys include root, target (repository), timestamp, snapshot, and delegation keys.
+• Content trust is disabled by default and enabled by setting docker_content_trust=1.
+• Delegation keys allow controlled signing permissions without sharing target keys.
+• Keys and passphrases must be securely stored and backed up to protect repository integrity.
+
+DOCKER STORAGE:
+
+• Docker stores container files on a writable layer that is lost when the container is removed.
+• Volumes are Docker-managed, persist beyond container life, and can be shared across containers.
+• Bind mounts link host files/directories to containers but rely on host paths and pose security risks.
+• Tmpfs mounts store non-persistent data in memory, disappearing when the container stops.
+• Named pipes enable communication between Docker host and container, useful for API access and tools.
+
+DOCKER NETWORKS:
+
+• Docker supports multiple network types: host, bridge, overlay, Macvlan, and none.
+• Bridge is default for standalone containers; overlay connects multiple Docker daemons for swarm services.
+• Macvlan assigns MAC addresses to containers, useful for legacy apps.
+• Overlay networks encrypt traffic and require swarm mode; they enable secure multi-host communication.
+• User-defined bridge networks allow container name resolution and scoped communication.
+• Swarm services use overlay networks with routing mesh for load balancing and port publishing.
+• IPvlan offers performance benefits by bypassing Linux bridge and controls IP addressing.
+• Macvlan bridges containers to physical interfaces and supports VLAN sub-interfaces for granular control.
+
