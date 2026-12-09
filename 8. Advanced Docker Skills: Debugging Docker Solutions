@@ -1,0 +1,78 @@
+
+TROUBLESHOOTING INFRASTRUCTURE SOLUTIONS:
+
+• Troubleshooting cloud infrastructure requires new approaches due to limited visibility.
+• First, verify cloud provider service status via their online dashboards.
+• Check recent network changes like firewall rules or QoS that may impact performance.
+• Use traditional tools cautiously; they work better with IaaS than PaaS or SaaS models.
+• Monitor server load, disk space, essential OS services, and database performance as common issue sources.
+
+DEBUGGING INFRASTUCTURE SOLUTION:
+
+• Start network debugging by checking device power and connections.
+• Use command line tools like ipconfig, ping, tracert, and nslookup to diagnose IP and connectivity issues.
+• For microservices, complexity and lack of observability make debugging harder.
+• Third-party tools can automate request tracking and improve observability in microservices environments.
+
+
+COMMON DOCKER ISSUES:
+
+• Use Docker secrets to securely manage sensitive data instead of environment variables or embedding secrets in images.
+• Follow best practice of running one process per container to reduce complexity and improve security.
+• Build cache must be managed carefully to avoid slow builds and errors.
+• Always specify a non-root user in Dockerfiles to minimize security risks.
+• Continuously scan and monitor images for vulnerabilities using tools like Synk.
+• Use minimal base images and multi-stage builds to reduce image size and attack surface.
+• Employ metadata labels for better image management and documentation.
+• Use certified and signed Docker images to ensure authenticity and trust.
+
+
+DOCKER LOGGING AND CONFIGURATION:
+
+• Docker uses two log types: Daemon logs and Container logs.
+• Container logs capture stdout/stderr and can be accessed via docker logs or forwarded by logging drivers.
+• Logging drivers can be configured globally or per container, with JSON file as the default.
+• Containers use blocking or non-blocking modes for log delivery, affecting performance and reliability.
+• Alternative logging methods include application-managed logs, data volumes, or dedicated logging containers for better scalability and management.
+
+
+
+DOCKER LOGGING FORMATS:
+
+• Docker supports multiple logging drivers for container logs.
+• Local driver stores logs in optimized files with a default 100MB size per container.
+• Other drivers send logs to external systems like Logentries, Graylog, Syslog, AWS CloudWatch, ETW, Fluentd, Google Cloud, Journald, and Splunk.
+• Configuration for default drivers is done via daemon.json on Linux or Windows hosts.
+• Each driver formats and transmits logs differently to suit various monitoring and management tools.
+
+TROUBLESHOOTING DOCKER SOLUTIONS:
+
+• Troubleshoot Docker image builds and deployments focusing on common issues like runtime libraries, typos, naming conflicts, and networking.
+• Dockerfiles define image build steps; successful build to a step means prior steps succeeded.
+• Avoid container naming conflicts by managing container names and removing unused containers.
+• Ensure container communication in swarms, especially after container replacement.
+• Use Docker logs, Docker top, Docker stats, Docker inspect, and Docker history commands for troubleshooting and monitoring.
+
+TROUBLESHOOTING DOCKER AND KUBERNETES:
+
+• Kubernetes manages Docker containers using Deployments, Pods, Services, and Ingress.
+• Services route traffic to Pods via selectors matching Pod labels and ports.
+• Use kubectl commands like logs, describe, get, and exec for troubleshooting Pods and Services.
+• Common Pod errors include ImagePullBackoff, RunContainerError, VerifyNonRootError, and SetupNetworkError.
+• Troubleshoot non-responsive apps by checking Service endpoints and Ingress configuration with kubectl describe.
+
+DOCKER TROUBLESHOOTING TOOLS:
+
+• Docker troubleshooting varies by installation type; Docker Desktop includes built-in diagnostics.
+• Container monitoring tracks performance metrics to optimize and detect issues early.
+• Container security requires multiple tools for auditing vulnerabilities and enforcing policies.
+• Key tools include Docker Bench for Security, Anchore, OpenSCAP, Dagda, and Cilium for kernel-level security.
+• These tools help automate vulnerability scans, monitor runtime anomalies, and apply security policies without altering containers.
+
+TROUBLESHOOTING DOCKER DEPLOYMENTS:
+
+• Use Docker Desktop’s Troubleshoot page to restart, reset Kubernetes, clean data, or reset to factory defaults.
+• Run diagnostics from terminal if Docker Desktop won’t start; location differs by OS.
+• Deploying ML models on Azure involves uploading Docker files, building images if needed, and retrieving deployment logs for debugging.
+• On AWS, troubleshoot Docker container issues by validating JSON syntax, checking Dockerfile ports, and verifying authentication credentials and permissions.
+• Use Docker login to generate authentication files for private registries and upload them securely.
