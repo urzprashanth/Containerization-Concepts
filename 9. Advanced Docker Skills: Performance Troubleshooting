@@ -1,0 +1,58 @@
+IT PERFORMANCE ENGINEERING:
+
+• Performance engineering focuses on non-functional software requirements like throughput, latency, and memory usage.
+• It integrates performance considerations throughout the software lifecycle, unlike performance testing which is a final step.
+• Objectives include increasing business revenue, preventing system failures, reducing maintenance costs, and planning for future scalability.
+• The process involves elaboration, construction, and transition phases with collaboration among performance engineers, developers, analysts, and testers.
+
+PERFORMANCE ENGINEERING TECHNIQUES:
+
+• Break performance tests into tiers to isolate issues by application layer.
+• Use benchmark tests with fixed variables to identify causes of performance changes.
+• Monitor both software and hardware metrics to detect resource issues or waste.
+• Repeat tests at least three times for reproducibility and analyze complete data sets only.
+• Automate testing to focus on analysis and use visualizations to spot anomalies quickly.
+
+DOCKER PERFORMANCE ENGINEERING:
+
+• Docker containers by default can use all host CPU, which may cause resource contention.
+• Configure CPU and memory limits to prevent performance issues and resource starvation.
+• Use Docker volumes for persistent storage to minimize overhead and latency compared to bind mounts.
+• Choose networking mode carefully: bridging has less overhead than NAT for external communication.
+• Optimize Docker images by minimizing build context and use docker stats to monitor container resource usage in real-time.
+
+
+DOCKER RESOURCE MANAGEMENT:
+
+• Docker containers have unlimited default access to host RAM and CPU unless limits are set.
+• Use --memory or -m flag to set a hard memory limit; exceeding it kills the container.
+• --memory-swap controls total RAM plus swap space; swap is slower and should be used cautiously.
+• --memory-reservation sets a soft memory limit that reserves minimum RAM without killing the container.
+• CPU limits include --cpus for hard limits and --cpu-shares for weighted soft limits; --cpuset-cpus restricts container to specific CPUs.
+
+DOCKER PERFORMANCE ISSUES:
+
+• Minimize container size to improve spin-up and migration speed.
+• Monitor host resource usage like CPU, memory, and IO to avoid overload.
+• Standardize container environments and tools for easier performance management.
+• Test network performance in environments that mirror production regularly.
+• Identify and optimize bottlenecks using data-driven measurement before and after changes.
+
+PERFORMANCE ISSUE DIAGNOSTIC PLAN:
+
+• Docker provides two native tools for metrics: docker stats command and Docker REST API.
+• Docker stats shows real-time CPU, memory, I/O, network usage, and process counts per container.
+• Docker REST API streams detailed JSON metrics including CPU, memory, I/O, and network stats, enabling historical data storage.
+• Docker stats is simple for quick snapshots; the API is better for detailed, continuous monitoring and logging.
+
+DOCKER PERFORMANCE ENGINEERING TOOLS:
+
+• Gradle automates and streamlines script building for multiple languages and platforms.
+• Packer automates parallel creation of machine and Docker images with plugin support.
+• Chef manages container infrastructure, configuration, compliance, and scaling automation.
+• Otter provides centralized web dashboard for server provisioning, configuration, and monitoring.
+• Buddy and BuildMaster offer easy-to-use CI/CD pipelines with real-time workflow and cloud storage.
+• DigitalOcean simplifies configuration with one-click apps including Docker.
+• Calico enhances container security using micro firewalls and network policies.
+• Popular orchestration tools include Kubernetes, Google Container Engine, Docker Swarm, Azure Container Service, Amazon ECS, and ContainerShip.
+• Clair scans Docker containers for security vulnerabilities.
