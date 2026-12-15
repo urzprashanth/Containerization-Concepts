@@ -56,3 +56,11 @@ DOCKER PERFORMANCE ENGINEERING TOOLS:
 • Calico enhances container security using micro firewalls and network policies.
 • Popular orchestration tools include Kubernetes, Google Container Engine, Docker Swarm, Azure Container Service, Amazon ECS, and ContainerShip.
 • Clair scans Docker containers for security vulnerabilities.
+
+DOCKER MONITORING SOLUTIONS:
+
+• Monitoring container systems is vital due to their complexity and dynamic nature.
+• Containers can number in the hundreds or thousands and change frequently with traffic.
+• Regular monitoring helps detect issues early and maintain performance.
+• Several tools exist for container monitoring, including Docker API, ManageEngine, Librato, cAdvisor, Scout, Data Dog, Dynatrace, Sysdig, and Sematext.
+• These tools offer metrics collection, alerting, log monitoring, and performance analysis at container and application levels.
