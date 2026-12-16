@@ -1,0 +1,77 @@
+DOCKER PERFORMANCE OPTIMIZATION:
+
+• Containers run faster than virtual machines due to less emulation overhead.
+• Keep Docker images lean by including only necessary components to improve build and start times.
+• Use microservices architecture for smaller, faster, and more flexible container images.
+• Choose lightweight host OS like Linux for better container performance over heavy OS like Windows.
+• Decouple containers to enable independent scaling, reuse, and better performance.
+
+DOCKER DESIGN BEST PRACTICES:
+
+• Use small base images to reduce image size and speed up loading.
+• Employ multistage builds to include only necessary components for lean images.
+• Tag images with version and deployment destination for proper management.
+• Use data volumes for container storage, avoid writable layers and bind mounts in production.
+• Secure sensitive data with Docker Secrets and implement CI/CD pipelines with automated testing for quality assurance.
+
+DOCKER BOTTLENECKS:
+
+• Bottlenecks in Docker apps occur when components hit max capacity and can't meet demand.
+• Container monitoring is essential to detect bottlenecks by collecting and analyzing performance metrics.
+• Key bottlenecks include CPU capacity, disk space and I/O, memory usage, and container distribution across hosts.
+• Monitor CPU shares and throttling to balance CPU usage among containers.
+• Track disk space and I/O patterns to prevent storage bottlenecks.
+• Watch memory utilization and fails to manage container memory limits and host capacity.
+• Analyze container distribution to ensure proper orchestration and deployment consistency.
+
+PERFORMANCE PLANNING BEST PRACTICES:
+
+• Use docker logs and docker ps commands for simple log retrieval in development.
+• In production, implement centralized log aggregation for efficient multi-container log analysis.
+• Manage patches and updates securely for hosts and containers to maintain network security.
+• Monitor container health with service and system metrics to prevent outages and optimize resources.
+• Use load balancing and container orchestration (Docker SWARM, Kubernetes) for scaling and redundancy.
+• Maintain stable base images and consistent automated build processes to avoid version conflicts.
+• Use private image repositories to control access and support automated deployments.
+• Store container data centrally outside containers to reduce I/O overhead, improve security, and minimize image size.
+
+DOCKER PERFORMANCE PLANNING:
+
+• Docker images are blueprints for containers and should be lightweight to improve build and network efficiency.
+• Use .dockerignore to exclude unnecessary files from images and reduce size.
+• Store base images locally or use a Docker Registry to reduce latency and avoid build failures during network outages.
+• Monitor CPU, memory, disk I/O, and network usage at both container and host levels for performance tuning.
+• Minimize and combine Dockerfile layers using command chaining to speed up container load times while balancing complexity.
+
+DOCKER CAPACITY PLANNING:
+
+• Container capacity planning differs from bare metal and virtual machines.
+• Containers share host resources dynamically and scale out flexibly.
+• Predictable container environments require consistent, well-planned host configurations.
+• Monitor resource usage at host, container, and application levels to optimize scaling and performance.
+• Consider access permissions, kernel choice, container runtime, and security in host environment planning.
+
+DOCKER ORCHESTRATION:
+
+• Container orchestration manages multiple containers across hosts in production.
+• It automates deployment, scaling, networking, and container lifecycle management.
+• Orchestration tools like Kubernetes and Docker Swarm support microservices and integrate with CI/CD workflows.
+• Kubernetes suits complex environments; Docker Swarm is simpler and easier to use.
+• Both tools are available via Docker Desktop for container orchestration and scaling.
+
+DOCKER STORAGE OPTIMIZATION:
+
+• Docker containers use a writeable container layer for storage, but it is not persistent or portable.
+• Docker offers volumes and bind mounts for persistent data storage; volumes are preferred for production.
+• Bind mounts link to specific host paths and allow non-Docker access, posing security risks.
+• Volumes are managed by Docker, isolated from non-Docker processes, and support easier backup and migration.
+• Tmpfs mounts store data in memory for transient, secure storage, ideal for sensitive data but non-persistent.
+
+DOCKER NETWORK OPTIMIZATION:
+
+• Docker containers provide lightweight, standalone environments ideal for microservices and scaling.
+• Container communication is enabled via Docker network drivers including bridge, host, overlay, macvlan, and IPvlan networks.
+• Bridge networks connect containers on the same host; overlay networks enable cross-host communication.
+• Host networks offer high performance on Linux by sharing the host’s IP.
+• Macvlan is legacy, requiring special hardware modes; IPvlan offers direct IP control and better performance without port mapping.
+
